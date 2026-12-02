@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DS 3100 Analysis Reports · Aneesh Vasamreddy</title>
+<style>
+  :root { --ink:#1f2933; --muted:#5b6b7a; --rule:#dfe4e8; --accent:#B2182B; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:3rem 1.25rem 4rem;
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+         color:var(--ink); line-height:1.6; background:#fff; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:1.9rem; line-height:1.25; margin:0 0 .35rem; font-weight:650; }
+  .sub { color:var(--muted); margin:0 0 2.5rem; font-size:1.02rem; }
+  a.card { display:block; text-decoration:none; color:inherit;
+           border:1px solid var(--rule); border-radius:10px;
+           padding:1.35rem 1.5rem; margin-bottom:1.1rem;
+           transition:border-color .15s, box-shadow .15s, transform .15s; }
+  a.card:hover { border-color:var(--accent);
+                 box-shadow:0 2px 14px rgba(0,0,0,.07); transform:translateY(-1px); }
+  .tag { display:inline-block; font-size:.72rem; letter-spacing:.07em;
+         text-transform:uppercase; color:var(--accent); font-weight:700;
+         margin-bottom:.45rem; }
+  .card h2 { font-size:1.22rem; margin:0 0 .4rem; font-weight:620; }
+  .card p { margin:0; color:var(--muted); font-size:.96rem; }
+  footer { margin-top:2.75rem; padding-top:1.5rem; border-top:1px solid var(--rule);
+           color:var(--muted); font-size:.86rem; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Pupil/teacher ratios in Kansas public schools, 2023-24</h1>
+  <p class="sub">Web versions of two analysis reports for DS 3100: Fundamentals of Data Science &middot; Aneesh Vasamreddy &middot; Fall 2026</p>
+
+  <a class="card" href="report-1.html">
+    <span class="tag">Analysis Report 1</span>
+    <h2>Staffed by Size, Not by Need</h2>
+    <p>Does the share of students on free or reduced-price lunch go with how many students each teacher has? Three figures across 1,273 in-person schools, with a filterable scatter and a searchable table.</p>
+  </a>
+
+  <a class="card" href="report-2.html">
+    <span class="tag">Analysis Report 2</span>
+    <h2>Staffing Follows Size, by Doublings</h2>
+    <p>A multiple regression on 1,266 schools: enrollment, lunch share, level and locale. Set the predictors yourself and the model predicts for the school you describe; switch between the model with and without its 31 most influential schools.</p>
+  </a>
+
+  <footer>
+    Source: U.S. Department of Education, National Center for Education Statistics,
+    <em>Common Core of Data, Public Elementary/Secondary School Universe Survey, 2023-24 v.1a</em>,
+    <a href="https://nces.ed.gov/ccd/elsi/tableGenerator.aspx">ELSI Table Generator</a>.
+    Public domain U.S. federal government data. Built with R Markdown, plotly, crosstalk and DT.
+  </footer>
+</main>
+</body>
+</html>
